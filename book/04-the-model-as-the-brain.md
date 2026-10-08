@@ -45,7 +45,7 @@ The body stays on your laptop; the brain runs on the GPU box; the wire (next cha
 
 ## The three brains
 
-This project runs not one model but three, because there is no single VLA that drives every robot well, and running more than one is itself instructive. Here they are at a glance; later chapters give each its due.
+This project runs not one model but three, because there is no single VLA that drives every robot well, and running more than one is itself instructive. Here they are at a glance, with an honest status — GR00T drives Unity end to end; LingBot-VLA is served on the Spark; OpenVLA is so far only tested against a stub; later chapters give each its due.
 
 | Model | Drives | Action style | Roughly |
 |---|---|---|---|
@@ -66,7 +66,7 @@ You do not need to know what "diffusion," "flow-matching," or "tokens" mean to u
 - Training on thousands of hours of many robots made each model a **generalist** — able to produce a plausible action for a familiar verb on a familiar robot, with no task-specific code.
 - **Zero-shot** performance (no adaptation) is usually *reasonable, not good*. That gap is expected, and closing it is what demonstrations and fine-tuning are for.
 - The model needs a **GPU** and so runs on its own machine — an owned desktop box or a rented cloud instance — while the body stays on the laptop.
-- The project runs **three** VLAs: OpenVLA (arms, single delta), GR00T (humanoids, chunk — the primary one here), and LingBot (other humanoids, 55-dim chunk). They differ completely inside but share one interface.
+- The project runs **three** VLAs: OpenVLA (arms, single delta), GR00T (humanoids, chunk — the primary one here), and LingBot (other humanoids, 55-dim chunk). They differ completely inside but share one interface. Status: GR00T drives Unity end to end; LingBot-VLA is served on the Spark; OpenVLA is so far only tested against a stub.
 
 That shared interface is the wire. The next chapter is the single most important design decision in the project: one message format that makes the mock, the model, and even a human indistinguishable to Unity.
 

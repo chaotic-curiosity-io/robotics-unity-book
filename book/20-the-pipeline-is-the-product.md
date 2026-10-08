@@ -113,4 +113,4 @@ You came in not knowing what a vision-language-action model was. You are leaving
 
 ---
 
-*Unitree G1 and Franka Panda robots, simulated in Unity 6 (PhysX), driven by GR00T, OpenVLA, and LingBot over one WebSocket protocol, with training on an owned NVIDIA DGX Spark. This chapter is a synthesis — it introduces no new experiments. Every result it references was built and verified in Chapters 1–19; the toolkit behind them is consolidated in the [methods and protocol reference](methods-reference.md), and the code lives in the [repository](https://github.com/chaotic-curiosity-io/robotics-unity).*
+*Unitree G1 and Franka Panda robots, simulated in Unity 6 (PhysX), on one WebSocket protocol — GR00T drives Unity end to end; LingBot-VLA is served on the Spark; OpenVLA is so far only tested against a stub — with training on an owned NVIDIA DGX Spark. This chapter is a synthesis — it introduces no new experiments. The results it references come from Chapters 1–19, and each chapter states its status; the toolkit behind them is consolidated in the [methods and protocol reference](methods-reference.md), and the code is in a private repository (available on request).*

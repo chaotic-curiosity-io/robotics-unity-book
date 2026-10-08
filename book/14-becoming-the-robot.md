@@ -35,7 +35,7 @@ Two retargeters cover the project's hands: one for the 6-degree-of-freedom hands
 
 The output of all three stages is a chunk of joint targets that simply **holds your current pose** — the robot mirrors where your hand is now, and updates as you move. That chunk goes out on port 8766 in the ordinary protocol, and the recorder captures it as a demonstration.
 
-> 📷 **Figure — hand teleop in action.** *Capture: a split image of your hand in the webcam (with MediaPipe landmarks overlaid) beside the Unity robot's hand in the matching pose. Save as `assets/hand-teleop.png`.*
+<!-- > 📷 **Figure — hand teleop in action.** *Capture: a split image of your hand in the webcam (with MediaPipe landmarks overlaid) beside the Unity robot's hand in the matching pose. Save as `assets/hand-teleop.png`.* -->
 
 ---
 

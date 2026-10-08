@@ -116,9 +116,8 @@ Reference material for readers who want the exact numbers.
 ## Figures
 
 Diagrams are drawn inline. Screenshots, Rerun captures, and demonstration clips
-are marked with a `> 📷 **Figure —**` placeholder that names the exact scene or
+are marked in the chapter source with a hidden `📷 Figure —` placeholder comment that names the exact scene or
 command that produces them; drop the captured media in under
-[`assets/`](assets) and replace the placeholder. Everything the book describes is
-runnable from the repository — the [main README](https://github.com/chaotic-curiosity-io/robotics-unity)
-and [`TESTING.md`](https://github.com/chaotic-curiosity-io/robotics-unity/blob/main/TESTING.md)
-have the per-robot recipes.
+[`assets/`](https://github.com/chaotic-curiosity-io/robotics-unity-book/tree/main/book/assets) and replace the placeholder. Everything the book describes is
+runnable from the main project's code (private repository; available on request) — its main README
+and `TESTING.md` have the per-robot recipes.

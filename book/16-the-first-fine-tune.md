@@ -48,7 +48,7 @@ Rather than immediately wiring the fresh checkpoint into Unity, the project firs
 
 An average of one-and-a-half degrees of error across the joints means the model learned to reproduce the demonstrated sweep closely. This is the right thing to check first because it is fast, deterministic, and isolates the model from every live-loop variable (frames, cadence, buffering). If the offline error had been large, there would be no point serving it; because it was small, serving was worth doing.
 
-> 📷 **Figure — predicted vs. demonstrated joints.** *Capture: the offline-eval plot (predicted joint trajectory overlaid on the demonstrated one across a held-out episode). Save as `assets/g1-push-eval.png`.*
+<!-- > 📷 **Figure — predicted vs. demonstrated joints.** *Capture: the offline-eval plot (predicted joint trajectory overlaid on the demonstrated one across a held-out episode). Save as `assets/g1-push-eval.png`.* -->
 
 ---
 

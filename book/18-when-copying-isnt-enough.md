@@ -55,7 +55,7 @@ Two real details make the transfer concrete, and both are the "conventions" less
 
 The current status is honest: the server is built and tested in the sandbox, the Unity side is written but not yet compiled, and the success bar — a G1 that stands, then walks under keyboard command, in Unity physics with no pin — is the next thing to verify. It is a track in progress, and the sim-to-sim gap study is itself the deliverable.
 
-> 📷 **Figure — the un-pinned G1 standing under an RL policy.** *Capture: the RL locomotion scene with the base un-pinned, G1 holding itself upright (or the `--policy stand` default-pose test). Save as `assets/rl-locomotion.png`.*
+<!-- > 📷 **Figure — the un-pinned G1 standing under an RL policy.** *Capture: the RL locomotion scene with the base un-pinned, G1 holding itself upright (or the `--policy stand` default-pose test). Save as `assets/rl-locomotion.png`.* -->
 
 ---
 

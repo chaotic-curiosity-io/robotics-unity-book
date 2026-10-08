@@ -25,7 +25,7 @@ Unity imports that blueprint into a tree of **ArticulationBody** components — 
 
 One detail matters enough to state now, because the whole codebase depends on it: **joints are identified by their URDF name, not by their position in the Unity scene.** When the scene-setup code wires up the G1's 29 joints, it looks each one up by its blueprint name — `left_shoulder_pitch`, `waist_yaw`, and so on — never by where it happens to sit in the object tree. This is what lets the Python server and the Unity body agree, exactly, on which number drives which joint. (Chapter 7 is entirely about that agreement.)
 
-> 📷 **Figure — the imported G1 in the Unity editor.** *Capture: run `VLA/Import G1 URDF (29-DoF)` then `VLA/Setup Humanoid Scene (G1, 29-DoF arms-only)` from the editor menu, and screenshot the Scene view with the articulation hierarchy expanded. Save as `assets/g1-imported.png`.*
+<!-- > 📷 **Figure — the imported G1 in the Unity editor.** *Capture: run `VLA/Import G1 URDF (29-DoF)` then `VLA/Setup Humanoid Scene (G1, 29-DoF arms-only)` from the editor menu, and screenshot the Scene view with the articulation hierarchy expanded. Save as `assets/g1-imported.png`.* -->
 
 *(One sharp edge, recorded here so it does not bite you: on Apple Silicon Macs the scripted importer must use Unity's built-in convex decomposer, not the package's V-HACD option — the V-HACD library ships only an Intel binary and throws on an arm64 Mac, silently producing a robot with no collision shapes.)*
 
@@ -75,7 +75,7 @@ One last piece of the body is easy to forget: the **camera**. The model's entire
 
 That rendering has a cost — reading pixels back from the GPU briefly stalls it — but at five observations per second it is comfortably affordable. The camera is as much part of the embodiment as the joints: change where it points, and you change what the model can know.
 
-> 📷 **Figure — what the robot sees.** *Capture: with a scene running, save one 224×224 JPEG that `CameraCapture` produced (the same frame sent in an observation), e.g. from a Rerun session's `camera` panel. Save as `assets/robot-camera-view.png`.*
+<!-- > 📷 **Figure — what the robot sees.** *Capture: with a scene running, save one 224×224 JPEG that `CameraCapture` produced (the same frame sent in an observation), e.g. from a Rerun session's `camera` panel. Save as `assets/robot-camera-view.png`.* -->
 
 ---
 

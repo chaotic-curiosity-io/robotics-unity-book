@@ -57,7 +57,7 @@ The repair was small and exactly matched the lesson. Each embodiment profile now
 
 Re-served, the same model produced the same 16-action chunks — now advertised at **5 Hz**, i.e. **3.2 seconds** of motion each. The push played at the tempo it was demonstrated, and the buffer stayed comfortably full. Two symptoms, one number, gone.
 
-> 📷 **Figure — before and after.** *Capture: two short clips (or Rerun `inference_ms` + buffer traces) of the same served push policy at the wrong 50 Hz (racing/stuttering) and the correct 5 Hz (smooth). Save as `assets/cadence-before-after.png`.*
+<!-- > 📷 **Figure — before and after.** *Capture: two short clips (or Rerun `inference_ms` + buffer traces) of the same served push policy at the wrong 50 Hz (racing/stuttering) and the correct 5 Hz (smooth). Save as `assets/cadence-before-after.png`.* -->
 
 ---
 

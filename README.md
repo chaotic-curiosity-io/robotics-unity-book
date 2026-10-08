@@ -16,4 +16,4 @@ Built as a [Jekyll](https://jekyllrb.com/) site (the `jekyll-theme-cayman`
 theme); chapters live in [`book/`](book/), the landing page is
 [`index.md`](index.md). This is the companion book to the robotics-unity project
 (the servers, Unity project, teleoperation prototypes, and training scripts it
-describes live in the main project repository).
+describes live in the main project repository — private; available on request).

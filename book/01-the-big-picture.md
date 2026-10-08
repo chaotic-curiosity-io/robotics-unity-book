@@ -88,4 +88,4 @@ Continue to [Chapter 02 — The Vocabulary](02-the-vocabulary.md).
 
 ---
 
-*This project drives three vision-language-action models against simulated Unity robots — a robot arm and several humanoids — over one WebSocket protocol, on a Mac for development and an NVIDIA GPU box for real inference. Everything in this chapter is expanded, with real code and real messages, in the chapters that follow.*
+*This project wires three vision-language-action models to simulated Unity robots — a robot arm and several humanoids — over one WebSocket protocol, on a Mac for development and an NVIDIA GPU box for real inference: GR00T drives Unity end to end; LingBot-VLA is served on the Spark; OpenVLA is so far only tested against a stub. Everything in this chapter is expanded, with real code and real messages, in the chapters that follow.*

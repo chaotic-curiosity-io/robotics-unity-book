@@ -42,7 +42,7 @@ So for the Unity G1, LingBot needs a config and norm-stats before it drives well
 | Model | Robots | What runs today | What a new robot needs |
 |---|---|---|---|
 | **GR00T** | G1 (+Dex3), GR-1, H1 | G1 zero-shot (`REAL_G1`) | fine-tune for others; tier sets the cost |
-| **OpenVLA** | Panda, WidowX arms | reasonable zero-shot on arms | RLDS fine-tune for your task |
+| **OpenVLA** | Panda, WidowX arms | not yet run here — only a mock stub has driven the Unity Panda (zero-shot on its pretraining arms is expected, untested) | RLDS fine-tune for your task |
 | **LingBot** | G1, AgiBot A2, GR-2 | robots with shipped config + norm-stats (e.g. Aloha dual-arm) | a config + norm-stats (small recording), or a fine-tune |
 
 > **Insight: "supported" is a spectrum, and the config is the gate.**

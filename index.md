@@ -144,5 +144,5 @@ Start: [Chapter 20 — The Pipeline Is the Product](book/20-the-pipeline-is-the-
 
 *A [Chaotic Curiosity](https://chaoticcuriosity.io) project. The servers, the
 Unity project, the teleoperation prototypes, and the training scripts behind
-this book all live in the
-[repository](https://github.com/chaotic-curiosity-io/robotics-unity).*
+this book all live in a
+private repository (available on request).*

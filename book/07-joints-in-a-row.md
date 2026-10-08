@@ -31,7 +31,7 @@ Concretely, here is the order every part of the system uses for the 29-DoF Unitr
 
 Legs first, then waist, then arms — that is the blueprint's order, so it is everyone's order. Now several earlier details click into place. Chapter 3 said the humanoid's legs are held while the arms move: that is indices **0–11 held**, **12–28 driven**. The structured-observation code that builds the model's input knows the waist starts at index **12**, the left arm at **15**, the right arm at **22** — those are not magic numbers, they are the block boundaries of this table. When the model returns arm targets, the mapping code writes them into exactly those slots.
 
-> 📷 **Figure — the 29 joints, labeled on the robot.** *Capture: in the Unity Scene view, select the G1 and screenshot with a few joints (hip, waist, shoulder, elbow) labeled, or annotate a still. Save as `assets/g1-joint-order.png`.*
+<!-- > 📷 **Figure — the 29 joints, labeled on the robot.** *Capture: in the Unity Scene view, select the G1 and screenshot with a few joints (hip, waist, shoulder, elbow) labeled, or annotate a still. Save as `assets/g1-joint-order.png`.* -->
 
 Because both sides derive this order from the same file, they cannot drift apart by accident. If someone swaps to a different URDF, both sides pick up the new order together. The contract is the file, not a comment in the code that someone has to remember to update.
 

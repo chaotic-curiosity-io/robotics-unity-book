@@ -67,7 +67,7 @@ When a human is watching a policy drive and **takes over** to fix a mistake — 
 > **Insight: a demonstration and a rollout are the same file, and that is the whole point.**
 > Open two episode folders — one recorded from a policy, one recorded from your own hands — and you cannot tell which is which. Same `meta.json`, same `steps.jsonl` shape, same frames. The only difference is a fact you'd have to remember, not read. That indistinguishability is not a coincidence to admire; it is the mechanism by which your effort at the keyboard or in front of a camera becomes training data with zero glue. Every driver you add — and the next chapter adds your hands — inherits the entire downstream pipeline for free.
 
-> 📷 **Figure — an episode on disk.** *Capture: a file-browser or `tree` view of one `episode_000000/` folder with `meta.json`, `steps.jsonl`, and a few `frames/*.jpg`, plus a couple of `steps.jsonl` lines. Save as `assets/episode-on-disk.png`.*
+<!-- > 📷 **Figure — an episode on disk.** *Capture: a file-browser or `tree` view of one `episode_000000/` folder with `meta.json`, `steps.jsonl`, and a few `frames/*.jpg`, plus a couple of `steps.jsonl` lines. Save as `assets/episode-on-disk.png`.* -->
 
 ---
 

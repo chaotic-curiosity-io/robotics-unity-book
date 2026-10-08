@@ -48,7 +48,7 @@ uv run test_client_groot.py                    # a fake Unity client: verify chu
 
 The `test_client_groot.py` step is worth pausing on: it is a *fake Unity* written in Python that connects to the server, sends synthetic observations, and checks the chunks come back well-formed. You can validate the entire server side — protocol, chunk shape, timing — before opening Unity at all. Then, in Unity, you point the humanoid scene at `ws://localhost:8766`, press Play, and watch the G1's arms sway and its hands curl. The arm track is the same pattern on port `8765` with `inference_server.py --mock`.
 
-> 📷 **Figure — the mock loop running.** *Capture: `groot_server.py --backend mock --rerun` with the Unity G1 scene in Play mode; screenshot the Rerun viewer (posed G1 + action channels swaying) beside the Unity Game view. Save as `assets/mock-first-light.png`.*
+<!-- > 📷 **Figure — the mock loop running.** *Capture: `groot_server.py --backend mock --rerun` with the Unity G1 scene in Play mode; screenshot the Rerun viewer (posed G1 + action channels swaying) beside the Unity Game view. Save as `assets/mock-first-light.png`.* -->
 
 ---
 

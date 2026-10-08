@@ -29,7 +29,7 @@ When a server runs with visualization on, every step logs to a shared layout wit
 
 Everything shares one timeline, so you can scrub to any moment and see the camera frame, the pose, the action, and the latency *for that exact step* together. A frame bug shows up as the 3D robot leaning the wrong way while the action channel says "forward." A joint scramble shows up as the wrong limb moving when a channel spikes. A cadence problem shows up in the `inference_ms` and buffer timing. The panel turns invisible bugs visible.
 
-> 📷 **Figure — the Rerun instrument panel.** *Capture: run any server with `--rerun` against a live scene and screenshot the full Rerun window (camera, posed robot, action/proprio time series, latency). Save as `assets/rerun-panel.png`.*
+<!-- > 📷 **Figure — the Rerun instrument panel.** *Capture: run any server with `--rerun` against a live scene and screenshot the full Rerun window (camera, posed robot, action/proprio time series, latency). Save as `assets/rerun-panel.png`.* -->
 
 ---
 

@@ -57,7 +57,7 @@ A **310,932-fold** reduction in peak jerk, for free, at no cost in cycle time �
 > **Insight: honest benchmarks measure the trap, not the generator's own story.**
 > There is a subtle way to cheat this measurement, and the project deliberately avoids it. If you asked each trajectory generator to report its *own* jerk, a profile that takes big acceleration steps could under-sample them and report a flatteringly small number. So the benchmark ignores every generator's self-report: it re-plans each profile on a fine 1,000-samples-per-second grid and computes jerk by *finite-differencing the actual positions* — the same way you would measure a real robot with an encoder. The 310,932× is a measurement, not a claim, because the measurement was designed not to be spoofable. (This is the same discipline the companion book calls out when an automated scorer lies: never trust a number a system reports about itself.)
 
-> 📷 **Figure — raw vs. S-curve jerk.** *Capture: the benchmark's jerk-over-time plot for `pick_place`, raw versus S-curve (or the committed `benchmarks/results/motion/latest.md` table). Save as `assets/motion-jerk.png`.*
+<!-- > 📷 **Figure — raw vs. S-curve jerk.** *Capture: the benchmark's jerk-over-time plot for `pick_place`, raw versus S-curve (or the committed `benchmarks/results/motion/latest.md` table). Save as `assets/motion-jerk.png`.* -->
 
 ---
 

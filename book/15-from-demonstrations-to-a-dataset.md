@@ -92,7 +92,7 @@ One more thing the conversion decides: *which* training ecosystem you are feedin
 
 You do not need the details of RLDS to take the point: the *record* step produced one universal format (Chapter 13), and the *convert* step fans that one format out to whichever ecosystem the target model uses. The universal recording format is what makes it a fan-*out* rather than a fork all the way back to Unity — every model's converter starts from the same episode folders.
 
-> 📷 **Figure — one recording, two ecosystems.** *Capture: a diagram (or screenshot of the converted `meta/` folder) showing `episode_*/` → LeRobot v2.1 (GR00T) and → RLDS (OpenVLA). Save as `assets/convert-fanout.png`.*
+<!-- > 📷 **Figure — one recording, two ecosystems.** *Capture: a diagram (or screenshot of the converted `meta/` folder) showing `episode_*/` → LeRobot v2.1 (GR00T) and → RLDS (OpenVLA). Save as `assets/convert-fanout.png`.* -->
 
 ---
 

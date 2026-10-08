@@ -63,7 +63,7 @@ Two sharp edges show up the moment you send a real observation, and both are the
 
 Neither of these is a bug in the model; both are the model telling you, tersely, that you handed it something outside what it was trained to accept. The bridge exists to absorb exactly this kind of friction so Unity never has to know about it.
 
-> 📷 **Figure — real GR00T driving the Unity G1.** *Capture: with `serve` running on the Spark and the Unity G1 scene pointed at `ws://chaotic-spark:8766`, screenshot the G1 mid-reach in the Game view. Save as `assets/real-groot-g1.png`.*
+<!-- > 📷 **Figure — real GR00T driving the Unity G1.** *Capture: with `serve` running on the Spark and the Unity G1 scene pointed at `ws://chaotic-spark:8766`, screenshot the G1 mid-reach in the Game view. Save as `assets/real-groot-g1.png`.* -->
 
 ---
 
